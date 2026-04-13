@@ -32,7 +32,7 @@ setup(
                       "bs4",
                       "sphinx"],
     tests_require=[
-        "pytest==3.0.7",
+        "pytest==9.0.3",
     ],
     keywords = ['Landsat', 'Amazon', 'S3'],
     classifiers=[
